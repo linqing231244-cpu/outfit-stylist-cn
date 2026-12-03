@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国大陆穿搭助手"
+  short_description: "按城市、预算和体型挑选五套穿搭，核对购买链接并生成全身试穿图"
+  default_prompt: "用 $outfit-stylist-cn 给我搭配五套重庆冬季老钱风，每套 500 元以内。"
